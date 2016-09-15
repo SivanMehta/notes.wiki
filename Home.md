@@ -1,1 +1,2 @@
-Welcome to the notes wiki!
+- Welcome Freshman 2016
+- TOC 2016
