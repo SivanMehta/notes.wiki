@@ -1,2 +1,2 @@
 - Welcome Freshman 2016
-- TOC 2016
+- [TOC 2016](https://github.com/SivanMehta/notes/wiki/TOC-2016-Prep-Session)
